@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyshield-mcp"
+version = "1.0.0"
+description = "Zero-dependency, read-only Polymarket LP reward, Silent Assassin & UMA resolution risk MCP server (stdio)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "PolyShield Contributors" }
+]
+keywords = [
+    "polymarket",
+    "mcp",
+    "model-context-protocol",
+    "prediction-markets",
+    "liquidity-mining",
+    "uma",
+    "risk-audit",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://polyshield-radar.mazhouyi0.workers.dev"
+Repository = "https://github.com/mazhouyi0-hub/polyshield-mcp"
+"PolyShield CLI" = "https://github.com/mazhouyi0-hub/polyshield-check"
+"Telegram Channel" = "https://t.me/PolyShieldRadar"
+
+[project.scripts]
+polyshield-mcp = "polyshield_mcp:main"
+
+[tool.setuptools]
+py-modules = ["polyshield_mcp"]
